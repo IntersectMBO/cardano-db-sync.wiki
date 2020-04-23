@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 Docker builds of [cardano-db-sync](https://hub.docker.com/repository/docker/inputoutput/cardano-db-sync) are available on Docker Hub.
 ​
