@@ -2,10 +2,10 @@
 
 Docker builds of [cardano-db-sync](https://hub.docker.com/repository/docker/inputoutput/cardano-db-sync) are available on Docker Hub.
 ​
- Every release is tagged using semantic versioning and pushed to Docker Hub. For instance, images for release 1.4.0 can be pulled from Docker Hub via:
+ Every release is tagged using semantic versioning and pushed to Docker Hub. For instance, images for release 2.1.0 can be pulled from Docker Hub via:
 ​
 ```
-$ docker pull inputoutput/cardano-db-sync:1.4.0
+$ docker pull inputoutput/cardano-db-sync:2.1.0
 ```
 ​
 or the latest development version can be pulled using:
